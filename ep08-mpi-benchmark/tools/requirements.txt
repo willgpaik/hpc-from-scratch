@@ -1,0 +1,6 @@
+# For the visualization and charting tools.
+#   python3 -m venv golenv && . golenv/bin/activate
+#   pip install -r tools/requirements.txt
+numpy
+pillow
+matplotlib

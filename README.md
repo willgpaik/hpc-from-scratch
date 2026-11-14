@@ -15,6 +15,7 @@ Each episode has its own directory with templates and a short troubleshooting gu
 | 5 | Slurm Configuration | [post](https://theloginnode.com/posts/hpc-from-scratch-05/) | [ep05-slurm/](ep05-slurm/) |
 | 6 | Slurm Accounting, QOS, and Fair Share | [post](https://theloginnode.com/posts/hpc-from-scratch-06/) | [ep06-slurm-accounting/](ep06-slurm-accounting/) |
 | 7 | Lmod and Apptainer | [post](https://theloginnode.com/posts/hpc-from-scratch-07/) | [ep07-lmod-apptainer/](ep07-lmod-apptainer/)
+| 8 | MPI and Benchmark | [post](https://theloginnode.com/posts/hpc-from-scratch-08/) | [ep08-mpi-benchmark/](ep08-mpi-benchmark/)
 
 ## The Cluster
 

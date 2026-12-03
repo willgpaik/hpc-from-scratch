@@ -11,7 +11,7 @@ The blog post explains what each piece does and why. This directory holds the fi
 | `configs/slurm_gpu_excerpt.conf` | GPU-related `slurm.conf` lines to merge into the full file from `ep05-slurm` |
 | `scripts/check_gpu_isolation.sh` | Checks GRES allocation and cgroup device isolation from the login node |
 | `scripts/gpu_matmul.py` | Times a 4096 x 4096 matrix multiply in FP32 and FP64 |
-| `scripts/gpu_matmul.sbatch` | Runs `gpu_matmul.py` in an Apptainer image through Slurm |
+| `scripts/gpu_matmul.sh` | Runs `gpu_matmul.py` in an Apptainer image through Slurm |
 | `scripts/check_bf16.py` | Shows whether BF16 is supported in hardware or only emulated |
 
 ## Before You Start
@@ -82,8 +82,8 @@ After the final step, verify:
 
 ```bash
 [wpaik@carrier ep09-gpu]$ cd scripts
-[wpaik@carrier scripts]$ sbatch gpu_matmul.sbatch
-[wpaik@carrier scripts]$ IMAGE=/shared/containers/pytorch/pytorch_latest.sif sbatch gpu_matmul.sbatch
+[wpaik@carrier scripts]$ sbatch gpu_matmul.sh
+[wpaik@carrier scripts]$ IMAGE=/shared/containers/pytorch/pytorch_latest.sif sbatch gpu_matmul.sh
 ```
 
 Results on corsair-01 (GTX 1660 SUPER):

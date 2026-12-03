@@ -1,6 +1,6 @@
 # Episode 6: Slurm Accounting, QOS, and Fair Share
 
-Configuration files and scripts for [Episode 6 of HPC From Scratch](https://theloginnode.com/posts/2026/06/hpc_from_scratch_06/). The blog post covers what each piece does and why. This directory is the source of the files referenced in that post.
+Configuration files and scripts for [Episode 6 of HPC From Scratch](https://theloginnode.com/posts/hpc-from-scratch-06/). The blog post covers what each piece does and why. This directory is the source of the files referenced in that post.
 
 ## Files
 

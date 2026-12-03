@@ -1,6 +1,6 @@
 # Episode 3: The WiFi Login Node
 
-Configuration templates for [Episode 3 of HPC From Scratch](https://theloginnode.com/posts/2026/04/hpc_from_scratch_03/). The blog post covers what each piece does and why. This directory is the source of the templates.
+Configuration templates for [Episode 3 of HPC From Scratch](https://theloginnode.com/posts/hpc-from-scratch-03/). The blog post covers what each piece does and why. This directory is the source of the templates.
 
 ## Files
 

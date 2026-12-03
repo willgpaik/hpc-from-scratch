@@ -1,6 +1,6 @@
 # Episode 5: Slurm - Installing the Job Scheduler
 
-Configuration files and Ansible playbooks for [Episode 5 of HPC From Scratch](https://theloginnode.com/posts/2026/05/hpc_from_scratch_05/). The blog post covers what each piece does and why. This directory is the source of the playbooks.
+Configuration files and Ansible playbooks for [Episode 5 of HPC From Scratch](https://theloginnode.com/posts/hpc-from-scratch-05/). The blog post covers what each piece does and why. This directory is the source of the playbooks.
 
 ## Files
 

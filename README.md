@@ -1,5 +1,7 @@
 # HPC From Scratch
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24963974.svg)](https://doi.org/10.5281/zenodo.24963974)
+
 Configuration files and command references for [The Login Node](https://theloginnode.com)'s **HPC From Scratch** series. Part 1 builds a six-node home HPC cluster for under $1,300, from choosing the hardware to scheduling GPUs in Slurm.
 
 Each episode has its own directory with the files used in that episode and a short troubleshooting guide. The blog posts cover the "why" and walk through everything step by step. This repo is the source of truth for the files referenced in those posts.
@@ -47,7 +49,7 @@ Depending on the episode, a directory contains:
 - Ansible playbooks (`playbooks/`)
 - Job scripts and helper scripts (`scripts/`)
 - Source code, modulefiles, or examples, where the episode needs them
-- A README with destination paths, setup order, and troubleshooting tips
+- A README with a file map and troubleshooting tips
 
 Copy the files to the paths listed in each episode's README, substitute any `<PLACEHOLDERS>`, and follow the blog post for the walkthrough.
 
@@ -63,12 +65,16 @@ If you use this work in your research or projects, please cite:
 
 ```bibtex
 @software{paik2026hpcscratch,
-  author = {Paik, Ghanghoon},
-  title  = {HPC From Scratch: Building a Budget HPC Cluster from Consumer Hardware},
-  url    = {https://github.com/willgpaik/hpc-from-scratch},
-  year   = {2026}
+  author    = {Paik, Ghanghoon},
+  title     = {HPC From Scratch: Building a Budget HPC Cluster from Consumer Hardware},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.24963974},
+  url       = {https://github.com/willgpaik/hpc-from-scratch}
 }
 ```
+
+To cite the Part 1 snapshot (tag `part-1`), use [10.5281/zenodo.24963975](https://doi.org/10.5281/zenodo.24963975).
 
 ## Connect
 
